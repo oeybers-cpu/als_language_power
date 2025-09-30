@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 6: Language and Power</title>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .tabs-column {
+            width: 25%;
+            background-color: #0a2463;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .content-column {
+            width: 75%;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background-color: white;
+        }
+        
+        .tab {
+            display: block;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+            font-weight: bold;
+        }
+        
+        .tab:hover {
+            background-color: #e67e22;
+        }
+        
+        .tab.active {
+            background-color: #e67e22;
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        h1 {
+            color: #0a2463;
+            margin-top: 0;
+            border-bottom: 2px solid #e67e22;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #e67e22;
+            margin-top: 20px;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .references-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .references-list li {
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        a {
+            color: #e67e22;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Notes section styles */
+        .notes-section {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        
+        .notes-section h2 {
+            color: #0a2463;
+            margin-top: 0;
+            border-bottom: 1px solid #e67e22;
+            padding-bottom: 8px;
+        }
+        
+        .note-instruction {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .notes-textarea {
+            width: 100%;
+            height: 150px;
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+            resize: vertical;
+        }
+        
+        .download-notes {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .download-notes:hover {
+            background-color: #d35400;
+        }
+        
+        .guiding-questions {
+            margin-top: 15px;
+        }
+        
+        .guiding-questions h3 {
+            color: #0a2463;
+            margin-bottom: 8px;
+        }
+        
+        .guiding-questions ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+        
+        .guiding-questions li {
+            margin-bottom: 5px;
+        }
+        
+        .note-tips {
+            font-size: 0.9em;
+            color: #777;
+            margin-top: 5px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="tabs-column">
+            <h1 style="color: white; margin-bottom: 20px;">Week 6: Language and Power</h1>
+            <ul>
+                <li><a href="#" class="tab active" data-tab="questions">Questions and Aims</a></li>
+                <li><a href="#" class="tab" data-tab="introduction">Introduction</a></li>
+                <li><a href="#" class="tab" data-tab="what-is-cda">What is Critical Discourse Analysis?</a></li>
+                <li><a href="#" class="tab" data-tab="key-concepts">Key Concepts in CDA</a></li>
+                <li><a href="#" class="tab" data-tab="power-relations">Power Relations and Language</a></li>
+                <li><a href="#" class="tab" data-tab="resistance">Resistance and Counter-Discourses</a></li>
+                <li><a href="#" class="tab" data-tab="examples">Examples of CDA in Action</a></li>
+                <li><a href="#" class="tab" data-tab="references">References</a></li>
+            </ul>
+        </div>
+        
+        <div class="content-column">
+            <div id="questions" class="tab-content active">
+                <h1>Questions and Aims</h1>
+                <p>This week's session focuses on understanding how language reflects, maintains, and resists power relations. We will explore the following key questions:</p>
+                <ul>
+                    <li>How does language function as a tool of power in society?</li>
+                    <li>What is Critical Discourse Analysis (CDA) and how can it help us analyze power relations in language?</li>
+                    <li>How do institutions and social structures use language to maintain power?</li>
+                    <li>In what ways can language be used to resist dominant power structures?</li>
+                    <li>How do issues of gender, race, and class manifest in discourse?</li>
+                </ul>
+                <p>By the end of this session, students should be able to:</p>
+                <ul>
+                    <li>Define and explain Critical Discourse Analysis as an interdisciplinary approach to studying language and power</li>
+                    <li>Identify key features of discourse that reflect power relations</li>
+                    <li>Apply basic CDA techniques to analyze texts for power dynamics</li>
+                    <li>Understand how language can both maintain and resist power structures</li>
+                    <li>Recognize the role of language in shaping social realities and identities</li>
+                </ul>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-questions" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="questions">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>How does language function as a tool of power in society?</li>
+                            <li>What is Critical Discourse Analysis (CDA) and how can it help us analyze power relations in language?</li>
+                            <li>How do institutions and social structures use language to maintain power?</li>
+                            <li>In what ways can language be used to resist dominant power structures?</li>
+                            <li>How do issues of gender, race, and class manifest in discourse?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Your notes don't need to be in English! Use your native language to capture your thoughts more naturally.</p>
+                </div>
+            </div>
+            
+            <div id="introduction" class="tab-content">
+                <h1>Introduction to Language and Power</h1>
+                <p>Language and power are fundamentally interconnected. Language is not a neutral medium but a social practice that reflects, reinforces, and sometimes challenges existing power structures. This week we will explore how language functions as a tool for exercising power in various social contexts.</p>
+                
+                <p>From the perspective of Critical Discourse Analysis (CDA), language is understood as a form of social practice that is deeply intertwined with power relations. CDA examines how discourse (spoken and written communication) reflects, reinforces, or challenges social structures, power relationships, and ideologies.</p>
+                
+                <p>As noted in the knowledge base, "Critical discourse analysis (CDA) is an interdisciplinary approach to studying language in relation to power and social issues. It examines how discourse (spoken and written communication) reflects, reinforces, or challenges social structures, power relationships, and ideologies."</p>
+                
+                <p>Language is not simply a reflection of reality but actively constructs our understanding of the world. Power is not only exercised through physical force but also through language, which shapes how we think, act, and relate to one another.</p>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-introduction" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="introduction">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>How is language not neutral but a social practice that reflects and reinforces power structures?</li>
+                            <li>What are the key characteristics of Critical Discourse Analysis (CDA) as described in the module?</li>
+                            <li>How does language construct our understanding of reality?</li>
+                            <li>What examples of language reflecting power can you think of in your daily life?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Consider writing about a personal experience where you noticed language being used to maintain or challenge power.</p>
+                </div>
+            </div>
+            
+            <div id="what-is-cda" class="tab-content">
+                <h1>What is Critical Discourse Analysis?</h1>
+                
+                <p>Critical Discourse Analysis (CDA) is an interdisciplinary approach to studying language in relation to power and social issues. It examines how discourse (spoken and written communication) reflects, reinforces, or challenges social structures, power relationships, and ideologies.</p>
+                
+                <p>Key characteristics of CDA:</p>
+                <ul>
+                    <li><strong>Explicit position</strong>: CDA researchers take an explicit stance to understand, expose, and resist social inequality</li>
+                    <li><strong>Critical and questioning</strong>: CDA researchers question assumptions about language and power, and are skeptical of claims that language is neutral and objective</li>
+                    <li><strong>Problem-oriented</strong>: CDA focuses on social problems like poverty, inequality, or racism to identify obstacles to their resolution</li>
+                    <li><strong>Interdisciplinary</strong>: CDA integrates linguistic analysis with insights from sociology, psychology, and other fields</li>
+                    <li><strong>Practical</strong>: CDA provides tools for analyzing real-world issues and developing interventions</li>
+                </ul>
+                
+                <p>Norman Fairclough's CDA framework provides a three-dimensional model for understanding discourse:</p>
+                <ul>
+                    <li><strong>Text analysis</strong>: Examining linguistic features (vocabulary, grammar, structure)</li>
+                    <li><strong>Discourse practice</strong>: How texts are produced, distributed, and consumed</li>
+                    <li><strong>Social practice</strong>: How discourse relates to broader social structures and power relations</li>
+                </ul>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-what-is-cda" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="what-is-cda">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>What are the key characteristics of CDA as described in the module?</li>
+                            <li>How does Fairclough's three-dimensional model (text, discourse practice, social practice) help in analyzing power relations?</li>
+                            <li>Why is CDA considered an interdisciplinary approach?</li>
+                            <li>How does CDA differ from traditional discourse analysis?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Try applying the three-dimensional model to a news article you read recently.</p>
+                </div>
+            </div>
+            
+            <div id="key-concepts" class="tab-content">
+                <h1>Key Concepts in Critical Discourse Analysis</h1>
+                
+                <h2>Power as Control</h2>
+                <p>CDA recognizes that language is not neutral but reflects and reinforces existing power structures. Power operates through language in several key ways:</p>
+                <ul>
+                    <li><strong>Control of Participants</strong>: Dominant groups can control who speaks, what topics are discussed, and what knowledge is considered legitimate</li>
+                    <li><strong>Control of Text and Talk</strong>: Powerful groups can control genre, speech acts, topics, and style of discourse</li>
+                    <li><strong>Formal Language</strong>: Use of specialized jargon or complex language to assert dominance and create distance</li>
+                    <li><strong>Controlling Turn-Taking</strong>: Powerful speakers may dictate who speaks and when in a conversation</li>
+                </ul>
+                
+                <h2>Three-Dimensional Model of Discourse (Fairclough)</h2>
+                <p>Norman Fairclough's framework for analyzing discourse includes three dimensions:</p>
+                <ul>
+                    <li><strong>Text</strong>: Analysis of linguistic features (vocabulary, grammar, structure)</li>
+                    <li><strong>Discourse Practice</strong>: How texts are produced, distributed, and consumed</li>
+                    <li><strong>Social Practice</strong>: How discourse relates to broader social structures and power relations</li>
+                </ul>
+                
+                <h2>Power Dynamics in Language</h2>
+                <p>Language reflects power dynamics through various features:</p>
+                <ul>
+                    <li><strong>Passive voice</strong>: Used to obscure agency (e.g., "Mistakes were made" rather than "We made mistakes")</li>
+                    <li><strong>Nominalization</strong>: Turning actions into abstract nouns (e.g., "the implementation of the policy" rather than "we implemented the policy")</li>
+                    <li><strong>Lexical choices</strong>: Words that carry ideological weight (e.g., "freedom fighter" vs. "terrorist")</li>
+                    <li><strong>Presupposition</strong>: Assumptions embedded in language that shape perception (e.g., "Why did you stop beating your wife?" presupposes you were beating your wife)</li>
+                </ul>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-key-concepts" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="key-concepts">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>How does language reflect power dynamics through features like passive voice, nominalization, and lexical choices?</li>
+                            <li>What is the role of presupposition in shaping perception?</li>
+                            <li>How do the concepts of control of participants, control of text and talk, formal language, and controlling turn-taking manifest in discourse?</li>
+                            <li>Can you think of an example from your own experience where language was used to maintain power?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Look for these linguistic features in a political speech or news article you read today.</p>
+                </div>
+            </div>
+            
+            <div id="power-relations" class="tab-content">
+                <h1>Power Relations and Language</h1>
+                
+                <p>Language is a key mechanism through which power relations are established, maintained, and challenged in society. Let's examine how language reflects and maintains power in different contexts.</p>
+                
+                <h2>Institutional Discourse</h2>
+                <p>Institutions (government, education, media, law) use language to establish authority and control. For example:</p>
+                <ul>
+                    <li>Legal language creates distance between experts and the public</li>
+                    <li>Bureaucratic language uses specialized jargon that can be inaccessible to ordinary citizens</li>
+                    <li>News media frames stories in ways that reflect dominant ideologies</li>
+                </ul>
+                
+                <h2>Gender and Language</h2>
+                <p>Language reflects and reinforces gender power dynamics:</p>
+                <ul>
+                    <li>Gendered language choices (e.g., "chairman" vs. "chairperson")</li>
+                    <li>Differences in conversational styles between genders</li>
+                    <li>How language constructs gender identities</li>
+                </ul>
+                
+                <h2>Race and Language</h2>
+                <p>Language plays a crucial role in racial power dynamics:</p>
+                <ul>
+                    <li>Racist discourse often uses specific linguistic strategies to construct "the Other"</li>
+                    <li>Media representations of racial groups often reflect and reinforce stereotypes</li>
+                    <li>Language policies can be used to marginalize minority groups</li>
+                </ul>
+                
+                <h2>Advertising and Consumer Culture</h2>
+                <p>Advertising uses language to create desires and shape consumer behavior, reflecting power relations in capitalist society:</p>
+                <ul>
+                    <li>Use of emotional appeals and persuasive language</li>
+                    <li>Construction of idealized lifestyles through language</li>
+                    <li>Commodification of language itself in branding</li>
+                </ul>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-power-relations" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="power-relations">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>How does institutional discourse (e.g., legal, educational, media) use language to establish authority and control?</li>
+                            <li>In what ways does gendered language reinforce or challenge power dynamics?</li>
+                            <li>How does racialized language construct 'the Other' and maintain racial hierarchies?</li>
+                            <li>How does advertising language shape consumer behavior and reinforce social norms?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Analyze a recent news article about immigration or a political speech for these patterns.</p>
+                </div>
+            </div>
+            
+            <div id="resistance" class="tab-content">
+                <h1>Resistance and Counter-Discourses</h1>
+                
+                <p>While language is often used to maintain power structures, it can also be a tool for resistance. CDA examines how marginalized groups use language to challenge dominant narratives and assert their own perspectives.</p>
+                
+                <h2>Strategies of Resistance</h2>
+                <p>Various linguistic strategies can be used to resist dominant power structures:</p>
+                <ul>
+                    <li><strong>Reverse discourse</strong>: Using the same terms that dominant groups use against them (e.g., reclaiming slurs)</li>
+                    <li><strong>Secret languages</strong>: Creating specialized vocabularies that exclude dominant groups (e.g., slang, argot)</li>
+                    <li><strong>Humor and irony</strong>: Using satire and humor to critique power structures</li>
+                    <li><strong>Alternative narratives</strong>: Creating counter-stories that challenge dominant representations</li>
+                    <li><strong>Code-switching</strong>: Shifting between language varieties to assert identity or resist assimilation</li>
+                </ul>
+                
+                <h2>Examples of Resistance Discourses</h2>
+                <p>Several examples illustrate how language can be used for resistance:</p>
+                <ul>
+                    <li><strong>#BringBackOurGirls campaign</strong>: Social media activism that used language to challenge government inaction on kidnapped Nigerian schoolgirls</li>
+                    <li><strong>Feminist language reforms</strong>: Changes in language to challenge gender inequality (e.g., "Ms." instead of "Miss" or "Mrs.")</li>
+                    <li><strong>LGBTQ+ language activism</strong>: Reclaiming terms and creating new vocabulary to challenge heteronormativity</li>
+                    <li><strong>Anti-racist discourse</strong>: Challenging racist language and representations in media and public discourse</li>
+                </ul>
+                
+                <p>As noted in the knowledge base, "Resistance, opposition and protest: Many of the discursive strategies employed by people in positions of power may be resisted by institutionally weaker persons or the relatively powerless. We point out in a number of places the various resistance strategies people have at their disposal, such as the creation of 'reverse discourse', forms of slang or secret languages or humorous discourses that employ techniques of satire or irony."</p>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-resistance" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="resistance">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>What are some linguistic strategies of resistance (e.g., reverse discourse, secret languages, humor, alternative narratives)?</li>
+                            <li>Can you think of examples of resistance discourses in current events?</li>
+                            <li>How does code-switching function as a strategy of resistance?</li>
+                            <li>What are the challenges and opportunities of using language for resistance in institutional settings?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Think about how you might use language to challenge power structures in your own community.</p>
+                </div>
+            </div>
+            
+            <div id="examples" class="tab-content">
+                <h1>Examples of CDA in Action</h1>
+                
+                <h2>Political Discourse Analysis</h2>
+                <p>CDA has been used to analyze political speeches and discourse. For example:</p>
+                <ul>
+                    <li>Analysis of "Rivers of Blood" speech by Enoch Powell, examining how language constructs racial division</li>
+                    <li>Analysis of Trump's campaign discourse, identifying populist rhetorical strategies</li>
+                    <li>Examination of Brexit discourse in UK media, identifying how language frames the EU relationship</li>
+                </ul>
+                
+                <h2>News Media Analysis</h2>
+                <p>Studies of newspaper coverage of various events reveal how language shapes public perception:</p>
+                <ul>
+                    <li>Analysis of how The Sun newspaper reported on the Hillsborough disaster, showing how language constructed certain narratives</li>
+                    <li>Study of media coverage of immigration, revealing how language constructs "the Other"</li>
+                    <li>Examination of news coverage of the Iraq War, examining how language justified military action</li>
+                </ul>
+                
+                <h2>Advertising Analysis</h2>
+                <p>Analysis of advertisements reveals how language constructs desire and reinforces social norms:</p>
+                <ul>
+                    <li>Analysis of cosmetic advertising, showing how language constructs beauty ideals</li>
+                    <li>Study of gendered advertising, revealing how language positions men and women differently</li>
+                    <li>Examination of "healthy" food advertising, showing how language creates health narratives</li>
+                </ul>
+                
+                <h2>Legal Discourse Analysis</h2>
+                <p>CDA has been applied to legal contexts to examine power dynamics:</p>
+                <ul>
+                    <li>Analysis of courtroom interactions, showing how language constructs power relations between judges, lawyers, and defendants</li>
+                    <li>Study of police interview transcripts, revealing how language is used to control the interaction</li>
+                    <li>Examination of legal documents, showing how language creates formal power structures</li>
+                </ul>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-examples" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="examples">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>How does political discourse (e.g., speeches, media coverage) reflect power relations?</li>
+                            <li>What are examples of media analysis using CDA (e.g., coverage of immigration, war, etc.)?</li>
+                            <li>How do advertising texts construct desire and reinforce social norms?</li>
+                            <li>What legal discourse examples can you find that reveal power dynamics?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Find a current news article and apply CDA principles to analyze it.</p>
+                </div>
+            </div>
+            
+            <div id="references" class="tab-content">
+                <h1>References</h1>
+                <ul class="references-list">
+                    <li>Blommaert, J. and Bulcaen, C. (2000). Critical discourse analysis. <i>Annual review of Anthropology</i>, 29(1), 447-466.</li>
+                    <li>Fairclough, N. (2001). Critical discourse analysis as a method in social scientific research. <i>Methods of critical discourse analysis</i>, 5(11), 121-138.</li>
+                    <li>Fairclough, N. (2013). Critical discourse analysis. In <i>The Routledge handbook of discourse analysis</i> (pp. 9-20). Routledge.</li>
+                    <li>Fairclough, N. (2013). <i>Critical discourse analysis: The critical study of language</i>. Routledge.</li>
+                    <li>Gramsci, A. (2011). <i>Prison notebooks volume 2</i> (Vol. 2). Columbia University Press.</li>
+                    <li>Halliday, M. and Matthiessen, C. (2004). <i>An introduction to functional grammar</i> (2nd ed.). London: Arnold.</li>
+                    <li>Van Dijk, T. A. (2015). Critical discourse analysis. In <i>The handbook of discourse analysis</i> (pp. 466-485).</li>
+                    <li>Abell, J., Condor, S., Lowe, R. D., Gibson, S., and Stevenson, C. (2007). Who ate all the pride? Patriotic sentiment and English national football support. <i>Nations and nationalism</i>, 13(1), 97-116.</li>
+                    <li>Andreouli, E., Greenland, K., and Figgou, L. (2020). Lay discourses about Brexit and prejudice.</li>
+                    <li>Simpson, P., Mayr, A., and Statham, S. (2019). <i>Language and Power: A Resource Book for Students</i> (2nd ed.). Routledge.</li>
+                    <li>simplypsychology.org. (n.d.). Critical Discourse Analysis. Available at: <a href="https://simplypsychology.org/critical-discourse-analysis.html">https://simplypsychology.org/critical-discourse-analysis.html</a></li>
+                </ul>
+                
+                <!-- Notes section -->
+                <div class="notes-section">
+                    <h2>Notes for this section</h2>
+                    <p class="note-instruction">Please take notes in your primary language to deepen your understanding and make connections to your own experiences.</p>
+                    <textarea id="notes-references" class="notes-textarea" placeholder="Start taking notes here..."></textarea>
+                    <button class="download-notes" data-tab-id="references">Download Notes</button>
+                    <div class="guiding-questions">
+                        <h3>Guiding Questions</h3>
+                        <ul>
+                            <li>How can you use the references provided to deepen your understanding of CDA?</li>
+                            <li>What are the key texts in the field of Critical Discourse Analysis that you want to explore further?</li>
+                            <li>How do the references connect to the concepts you've learned in this module?</li>
+                            <li>Which references would you recommend to a colleague interested in language and power?</li>
+                        </ul>
+                    </div>
+                    <p class="note-tips">Tip: Write down which references you want to read first and why they interest you.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Tab switching functionality
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all tabs
+                document.querySelectorAll('.tab').forEach(t => {
+                    t.classList.remove('active');
+                });
+                
+                // Add active class to clicked tab
+                this.classList.add('active');
+                
+                // Hide all content
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+                
+                // Show corresponding content
+                const tabId = this.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+        
+        // Download notes functionality
+        document.querySelectorAll('.download-notes').forEach(button => {
+            button.addEventListener('click', function() {
+                const tabId = this.getAttribute('data-tab-id');
+                const textarea = document.getElementById(`notes-${tabId}`);
+                const text = textarea.value;
+                
+                if (!text) {
+                    alert("There's nothing to download! Please add some notes first.");
+                    return;
+                }
+                
+                const blob = new Blob([text], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `language_power_notes_${tabId}.txt`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                
+                alert("Notes downloaded successfully!");
+            });
+        });
+    </script>
+</body>
+</html>
+
+
